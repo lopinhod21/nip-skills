@@ -2,7 +2,7 @@
 
 [**Baixar o pacote completo em ZIP**](https://github.com/lopinhod21/nip-skills/archive/refs/heads/main.zip) · [Ver exemplo de fluxograma](.agents/skills/diagram-design/assets/example-flowchart.html)
 
-Use as quatro skills para transformar relatos e evidências em fluxos de processo, matrizes de riscos, controles e relatórios. O pacote reúne as instruções do NIP e as ferramentas que as complementam. Os exemplos usam situações fictícias.
+Use as cinco skills para transformar relatos e evidências em fluxos de processo, matrizes de riscos, controles e relatórios. O pacote reúne as instruções do NIP e as ferramentas que as complementam. Os exemplos usam situações fictícias.
 
 ## Instalação no Windows
 
@@ -31,11 +31,12 @@ Confira se a resposta identifica o retorno para ajuste, registra a aprovação c
 | Skill | Função | Quando chamar |
 | --- | --- | --- |
 | [nip-processos](.agents/skills/nip-processos/SKILL.md) | Aplica o método do NIP e separa fatos, relatos, propostas e pendências. | Entrevistas, riscos, controles, responsabilidades, maturidade e relatórios. |
+| [grc-auditoria](.agents/skills/grc-auditoria/SKILL.md) | Verifica evidências, responsabilidades, segregação de funções, privacidade e indicadores. | Revisão obrigatória em mapeamentos, análises de riscos, auditorias e relatórios de processos. |
 | [diagram-design](.agents/skills/diagram-design/SKILL.md) | Gera diagramas em HTML com gráficos vetoriais SVG e oferece exemplos e verificadores. | Fluxogramas, raias por papel, mapas de calor e análises de causas. |
 | [caveman](.agents/skills/caveman/SKILL.md) | Encurta as respostas e preserva dados técnicos. | Comunicação direta durante o trabalho. |
 | [ponytail](.agents/skills/ponytail/SKILL.md) | Reaproveita o que existe e mantém as verificações necessárias. | Soluções simples e completas no nível `full`. |
 
-Para instalar uma skill individual, copie a respectiva pasta completa de `.agents/skills/` para o mesmo caminho no projeto. Chame-a pelo nome com `$`. O modelo de `AGENTS.md` pressupõe as quatro instaladas.
+Para instalar uma skill individual, copie a respectiva pasta completa de `.agents/skills/` para o mesmo caminho no projeto. Chame-a pelo nome com `$`. O modelo de `AGENTS.md` pressupõe as cinco instaladas.
 
 ## Exemplos de uso
 
@@ -45,7 +46,7 @@ Para instalar uma skill individual, copie a respectiva pasta completa de `.agent
 
 **Matriz de riscos e controles**
 
-> Use $nip-processos. Para cada etapa, relacione causa, evento, consequência, controle existente, evidência e melhoria proposta. Identifique obrigações aplicáveis e marque o que depende de confirmação.
+> Use $nip-processos e $grc-auditoria. Para cada etapa, relacione causa, evento, consequência, controle existente, evidência e melhoria proposta. Identifique obrigações aplicáveis e marque o que depende de confirmação.
 
 **Responsabilidades**
 
@@ -82,7 +83,7 @@ Baixe o ZIP novamente ou execute `git pull --ff-only` na cópia clonada. Compare
 
 ## Origem e licenças
 
-- **NIP** — `nip-processos` adapta o agente de diagramas do projeto para uso sem caminhos fixos. O arquivo `AGENTS.md` reúne as orientações de ativação.
+- **NIP** — `nip-processos` adapta o agente de diagramas do projeto para uso sem caminhos fixos. `grc-auditoria` complementa o método com a revisão de riscos e controles. O arquivo `AGENTS.md` reúne as orientações de ativação.
 - [Diagram Design 2.6](https://github.com/cathrynlavery/diagram-design) de Cathryn Lavery — [MIT](.agents/skills/diagram-design/LICENSE). A versão distribuída acrescenta ao SKILL.md as regras de preservação dos relatórios do NIP.
 - [Caveman](https://github.com/JuliusBrussee/caveman) de Julius Brussee — [licença](.agents/skills/caveman/LICENSE), [aviso](.agents/skills/caveman/NOTICE) e [licença MIT anterior](.agents/skills/caveman/LICENSE-MIT). Inclui apenas a skill de comunicação e os avisos.
 - [Ponytail 5.4.0](https://github.com/DietrichGebert/ponytail) de DietrichGebert — [MIT](.agents/skills/ponytail/LICENSE). Inclui a skill principal.
