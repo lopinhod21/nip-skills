@@ -2,6 +2,8 @@
 
 Nesta pasta e nas subpastas, leia e aplique [nip-processos](.agents/skills/nip-processos/SKILL.md). Mantenha [caveman](.agents/skills/caveman/SKILL.md) ativa e [ponytail](.agents/skills/ponytail/SKILL.md) em nível `full`. Preserve prazos, exceções, bases legais, responsáveis e evidências.
 
+Em todos os novos projetos e arquivos do NIP, siga a seção “Identidade visual e papel timbrado” de `nip-processos`. Use as opções da identidade visual da Objetiva Atacadista e o papel timbrado oficial em todas as páginas dos documentos.
+
 Em mapeamentos de processos, análises de riscos, auditorias e relatórios de processos, inclusive HTML, aplique as seguintes regras.
 
 1. Use `nip-processos` para estruturar o fluxo, as etapas e o contexto operacional.

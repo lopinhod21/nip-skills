@@ -16,6 +16,15 @@ Identifique a decisão que o usuário quer tomar, quem vai usar a resposta e o q
 
 Use o MOP NIP e o Guia de GRC como referências adaptáveis. Escolha apenas os conceitos que ajudem no caso. Cargos, alçadas, fases, formulários, prazos, pesos, escalas e exemplos dos guias são propostas até confirmação no projeto. Respeite regras vigentes comprovadas. Registre divergências entre a prática e o procedimento sem atribuir culpa. Preserve dados sensíveis usando papéis no lugar de nomes quando possível.
 
+## Identidade visual e papel timbrado
+
+Em todo novo projeto ou arquivo do NIP, use a identidade visual da Objetiva Atacadista. Os caminhos abaixo são relativos a esta skill.
+
+- Antes de criar o layout, leia `assets/tokens.json`. Em documentos, planilhas, apresentações, páginas, diagramas e gráficos, escolha apenas opções previstas para cada elemento. Consulte cores, tipografia e alternativas de fonte, espaçamentos, componentes e demais padrões aplicáveis. Confira contraste e legibilidade.
+- Em documentos paginados, inclusive DOCX, PDF e versões para impressão de HTML e planilhas, aplique `assets/Papel Timbrado.pdf` como fundo em todas as páginas. Preserve proporções, logotipo, marca-d’água e rodapé. Para A4 vertical, reserve pelo menos 32 mm no topo e 26 mm na base. Incorpore o fundo ao arquivo para funcionar offline. Mantenha o texto editável quando o formato permitir.
+- Preserve modelos existentes em revisões de conteúdo. Em novos relatórios HTML, mantenha a estrutura do modelo NIP, use a identidade nos elementos novos e restrinja o timbre à impressão. Em formatos sem página, aplique a identidade aos elementos visuais.
+- Antes de entregar, renderize e confira o timbre, as margens e o conteúdo de cada página. Se faltar um recurso necessário ou houver conflito com o modelo ou formato, informe a limitação e peça o original ou a decisão necessária. Não improvise a marca nem declare conformidade sem verificar.
+
 ## Padrão dos relatórios HTML do NIP
 
 - Preserve sempre o modelo HTML do processo. Para novos relatórios do NIP, use como referência a admissão de 17/12/2026 com os três fluxogramas. Só mude o padrão se o usuário pedir expressamente.

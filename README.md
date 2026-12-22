@@ -18,6 +18,12 @@ Quem usa Git também pode obter o pacote com o comando abaixo. Mantenha os arqui
 git clone https://github.com/lopinhod21/nip-skills.git
 ```
 
+## Identidade visual da Objetiva Atacadista
+
+O pacote interno inclui `tokens.json` e `Papel Timbrado.pdf` em `.agents/skills/nip-processos/assets/`. Ao copiar a skill para outro projeto interno, preserve essa pasta e seu `.gitignore`. A versão pública traz apenas as regras. Nessa instalação, copie os dois originais autorizados para a mesma pasta antes de gerar arquivos.
+
+A [regra da identidade visual](.agents/skills/nip-processos/SKILL.md#identidade-visual-e-papel-timbrado) vale para novos projetos e arquivos. Mantenha os originais, o ZIP interno e as entregas da empresa fora de repositórios públicos.
+
 ## Primeiro exercício
 
 Copie esta solicitação no Codex.
