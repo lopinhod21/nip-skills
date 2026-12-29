@@ -1,6 +1,6 @@
 ---
 name: grc-auditoria
-description: Valida riscos, controles e evidências em mapeamentos e auditorias de processos, matrizes RACI, avaliações de conformidade, revisões de indicadores como o IMP e relatórios de processos em texto ou HTML.
+description: Valida riscos, controles e evidências em mapeamentos e auditorias de processos, matrizes RACI, avaliações de conformidade, revisões de indicadores como o IMP e relatórios de processos em texto ou HTML. Revisa dossiês executivos do NIP.
 ---
 
 # GRC, Controles Internos e Auditoria de Processos
@@ -93,3 +93,7 @@ Antes de finalizar qualquer entrega, valide estas 4 perguntas em cada etapa crí
 - Seja direto, estruturado e prático. Use tabelas e listas curtas.
 - Priorize recomendações por **criticidade (Alta/Média/Baixa)** e **tipo de ação (Contenção imediata vs. Padronização vs. Automação)**.
 - Ao gerar relatórios ou HTMLs de processo, inclua sempre uma seção explícita de **"Lacunas e Pendências de Validação"** separada do fluxo consolidado. Se o modelo fixo não comportar essa seção ou a revisão for apenas textual, entregue as pendências separadamente, preservando o HTML.
+
+## Revisão de dossiês executivos
+
+Somente para dossiês, siga o [guia de nip-processos](../nip-processos/references/dossie.md). Confronte o sumário e os indicadores com os registros da cronologia e os totais do inventário. Distinga entrega parcial, validação, pedido e decisão aprovada. Confira a fonte e a data de cada alerta, as alçadas e os critérios de retomada quando aplicáveis. Registre as lacunas no diagnóstico. Preserve o padrão próprio das análises de processos.

@@ -1,6 +1,6 @@
 ---
 name: nip-processos
-description: Mapeia processos do NIP, diferencia fluxo atual de proposta, relaciona riscos e controles, monta matrizes RACI e orienta relatórios HTML e avaliações de maturidade.
+description: Mapeia processos do NIP, diferencia fluxo atual de proposta, relaciona riscos e controles, monta matrizes RACI e prepara dossiês executivos para decisão e orienta relatórios HTML e avaliações de maturidade.
 ---
 # Agente de diagramas do NIP
 
@@ -24,6 +24,12 @@ Em todo novo projeto ou arquivo do NIP, use a identidade visual da Objetiva Atac
 - Em documentos paginados, inclusive DOCX, PDF e versões para impressão de HTML e planilhas, aplique `assets/Papel Timbrado.pdf` como fundo em todas as páginas. Preserve proporções, logotipo, marca-d’água e rodapé. Para A4 vertical, reserve pelo menos 32 mm no topo e 26 mm na base. Incorpore o fundo ao arquivo para funcionar offline. Mantenha o texto editável quando o formato permitir.
 - Preserve modelos existentes em revisões de conteúdo. Em novos relatórios HTML, mantenha a estrutura do modelo NIP, use a identidade nos elementos novos e restrinja o timbre à impressão. Em formatos sem página, aplique a identidade aos elementos visuais.
 - Antes de entregar, renderize e confira o timbre, as margens e o conteúdo de cada página. Se faltar um recurso necessário ou houver conflito com o modelo ou formato, informe a limitação e peça o original ou a decisão necessária. Não improvise a marca nem declare conformidade sem verificar.
+
+## Dossiês executivos do NIP
+
+Ao criar ou revisar um dossiê, leia o [guia do dossiê](references/dossie.md) e use o [modelo de quatro páginas](assets/dossie.html) como padrão visual e editorial em PDF, DOCX e HTML. Aplique a revisão de `grc-auditoria`. Identifique o tipo de entrega pelo pedido, independentemente do formato. Se o pedido incluir análise e dossiê, entregue peças separadas e concilie os dados.
+
+A seção seguinte rege os relatórios de análise de processos. Preserve seu modelo e seus três fluxogramas. Não transfira a estrutura do dossiê para a análise.
 
 ## Padrão dos relatórios HTML do NIP
 

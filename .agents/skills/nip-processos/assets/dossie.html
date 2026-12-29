@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Dossiê executivo — {{protocolo}} — {{assunto}}</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+:root{--navy:#000928;--blue:#0E2E9B;--green:#00965E;--soft:#F2F5FF;--line:#D9E2FA;--mint:#EAF7F0;--ink:#005C3A}
+body{margin:0;color:var(--navy);font:9.5pt/1.38 Poppins,Arial,sans-serif;font-variant-numeric:tabular-nums;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+article{position:relative;width:210mm;min-height:297mm;padding:32mm 13mm 26mm;margin:auto;background:white url("{{timbre}}") center top/210mm 297mm no-repeat}
+article+article{break-before:page}
+header,footer{text-align:right;font-size:8pt}
+header{position:absolute;top:10mm;right:13mm;width:112mm}
+header b,header strong{display:block}
+header b,h3{color:var(--ink)}
+header strong{font-size:10pt}
+footer{position:absolute;bottom:23mm;left:13mm;right:13mm;border-top:1px solid var(--line);color:var(--blue)}
+main{border-top:3px solid var(--blue);border-image:linear-gradient(90deg,var(--blue) 68%,var(--green) 68%) 1;padding-top:3mm}
+section,aside,li,tr,.box{break-inside:avoid}
+section,aside,.box,.total{border:1px solid var(--line);border-radius:6px;padding:3mm;margin-bottom:3mm}
+section,.total,th,h2 b{background:var(--navy);color:white}
+section{border-left:5px solid var(--green);padding:4mm}
+small,label{display:block;text-transform:uppercase;font-size:7.5pt;letter-spacing:.35px;font-weight:600}
+small{color:#CCEBDD}
+h1{font-size:14pt;line-height:1.22;margin:5px 0}
+h2{font-size:11pt;border-bottom:1px solid var(--line);padding-bottom:5px;margin:0 0 7px}
+h2 b{display:inline-block;padding:1px 6px;border-radius:4px;margin-right:7px;background:var(--blue)}
+h3,p,ol,ul{margin:0 0 7px}
+h3{font-size:9.5pt}
+ol,ul{padding-left:18px}
+li+li{margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2mm;margin-bottom:3mm}
+.meta,.box,tr:nth-child(even){background:var(--soft)}
+.meta{grid-template-columns:repeat(3,minmax(0,1fr));font-size:9pt}
+.meta div,.proposal div>div{border-left:2px solid var(--blue);padding-left:6px;font-weight:600}
+.meta div:nth-child(n+4){border-color:var(--green)}
+label{color:#40506D}
+.metrics{grid-template-columns:repeat(4,minmax(0,1fr));text-align:center}
+.grid aside{margin:0;border-top:3px solid var(--blue);font-size:8.5pt;padding:2mm}
+.metrics strong{font-size:15pt;display:block}
+.metrics aside:last-child{border-color:var(--green);color:var(--ink)}
+.decision{background:var(--mint);border-left:4px solid var(--green)}
+table{width:100%;border-collapse:collapse;font-size:8.5pt;line-height:1.3}
+th,td{padding:5px;text-align:left;vertical-align:top;border:1px solid var(--line);overflow-wrap:anywhere}
+th{border-color:var(--navy)}
+td:first-child{font-weight:700}
+span{display:inline-block;border-radius:12px;padding:1px 5px;background:var(--blue);color:white;font-size:7.5pt;font-weight:600}
+.total{font-size:9pt;padding:2mm}
+.proposal{border-color:var(--blue)}
+.proposal span{float:right;background:var(--ink)}
+.proposal .grid>div{background:white;padding:6px}
+@media screen{body{background:var(--line)}article{margin:10px auto}}
+</style>
+<body>
+<article>
+<header><b>NIP · NÚCLEO DE INTELIGÊNCIA E PROCESSOS</b><strong>DOSSIÊ EXECUTIVO — REF. {{protocolo}}</strong>Governança de processos · Emissão em {{emissao}}</header>
+<main>
+<section><small>{{destinatario}} · {{finalidade}}</small>
+<h1>{{assunto}}</h1>{{sintese}}</section>
+<div class="grid meta box">
+<div><label>Referência / protocolo</label>{{protocolo}}</div>
+<div><label>Período avaliado</label>{{periodo}}</div>
+<div><label>Área emissora</label>{{emissor}}</div>
+<div><label>Escopo atual</label>{{escopo}}</div>
+<div><label>Proposta</label>{{proposta}}</div>
+<div><label>Responsável proposto</label>{{responsavel}}</div>
+</div>
+<h2><b>1</b>Sumário executivo e solicitação formal</h2>
+<p>{{contexto}}</p><p>{{efeito}}</p>
+<div class="grid metrics">
+<aside><strong>{{valor1}}</strong><label>{{indicador1}}</label>{{base1}}</aside>
+<aside><strong>{{valor2}}</strong><label>{{indicador2}}</label>{{base2}}</aside>
+<aside><strong>{{valor3}}</strong><label>{{indicador3}}</label>{{base3}}</aside>
+<aside><strong>{{valor4}}</strong><label>{{indicador4}}</label>{{base4}}</aside>
+</div>
+<aside class="decision"><h3>Objeto da deliberação solicitada</h3>
+<ol><li><b>{{acao}}</b> {{condicoes}}</li></ol></aside>
+</main><footer>NIP · Núcleo de Inteligência e Processos &nbsp; | &nbsp; {{protocolo}}</footer>
+</article>
+<article>
+<header><b>NIP · NÚCLEO DE INTELIGÊNCIA E PROCESSOS</b><strong>DOSSIÊ EXECUTIVO — REF. {{protocolo}}</strong>Governança de processos · Emissão em {{emissao}}</header>
+<main>
+<h2><b>2</b>Cronologia auditável dos fatos e dos impactos</h2>
+<p>{{fontes}}</p>
+<table><colgroup><col style="width:14%"><col style="width:10%"><col style="width:19%"><col style="width:41%"><col style="width:16%"></colgroup>
+<thead><tr><th>Data / Hora</th><th>Ref.</th><th>Agente / Área</th><th>Evento registrado</th><th>Impacto</th></tr></thead>
+<tbody><tr><td>{{data}}</td><td>{{ref}}</td><td>{{area}}</td><td>{{evento}}</td><td><span>{{impacto}}</span></td></tr></tbody></table>
+</main><footer>NIP · Núcleo de Inteligência e Processos &nbsp; | &nbsp; {{protocolo}}</footer>
+</article>
+<article>
+<header><b>NIP · NÚCLEO DE INTELIGÊNCIA E PROCESSOS</b><strong>DOSSIÊ EXECUTIVO — REF. {{protocolo}}</strong>Governança de processos · Emissão em {{emissao}}</header>
+<main>
+<h2><b>3</b>Diagnóstico do escopo e inventário</h2>
+<p>{{diagnostico}}</p>
+<div class="grid">
+<table><thead><tr><th>ID</th><th>Processo</th><th>Prior.</th><th>Situação</th></tr></thead>
+<tbody><tr><td>{{id}}</td><td>{{processo}}</td><td><span>{{prioridade}}</span></td><td><span>{{estado}}</span></td></tr></tbody></table>
+<table><thead><tr><th>ID</th><th>Processo</th><th>Prior.</th><th>Situação</th></tr></thead>
+<tbody><tr><td>{{id}}</td><td>{{processo}}</td><td><span>{{prioridade}}</span></td><td><span>{{estado}}</span></td></tr></tbody></table>
+</div>
+<div class="total">{{totais}}</div>
+<aside class="box"><b>Lacunas e Pendências de Validação</b><p>{{lacunas}}</p></aside>
+</main><footer>NIP · Núcleo de Inteligência e Processos &nbsp; | &nbsp; {{protocolo}}</footer>
+</article>
+<article>
+<header><b>NIP · NÚCLEO DE INTELIGÊNCIA E PROCESSOS</b><strong>DOSSIÊ EXECUTIVO — REF. {{protocolo}}</strong>Governança de processos · Emissão em {{emissao}}</header>
+<main>
+<h2><b>4</b>Acervo técnico preservado e alertas de governança</h2>
+<p>{{acervo}}</p>
+<div class="grid">
+<aside><b>{{alerta}}</b><p>{{evidencia_risco_acao}}</p></aside>
+</div>
+<h2><b>5</b>Proposta e encaminhamentos</h2>
+<p>{{justificativa}}</p>
+<aside class="proposal box">
+<h3><span>{{situacao}}</span>{{proposta}}</h3>
+<div class="grid"><div><label>Responsável proposto</label>{{responsavel}}</div><div><label>Escopo proposto</label>{{entrega}}</div></div>
+<b>Fundamento da proposta</b> {{fundamento}}
+</aside>
+<h3>Diretrizes operacionais e condições de execução</h3>
+<ul><li><b>{{diretriz}}</b> {{detalhe}}</li></ul>
+<h3>Critérios de retomada ou encerramento</h3>
+<p>{{criterios}}</p>
+</main><footer>NIP · Núcleo de Inteligência e Processos &nbsp; | &nbsp; {{protocolo}}</footer>
+</article>
+</body></html>

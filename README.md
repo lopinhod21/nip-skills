@@ -24,6 +24,12 @@ O pacote interno inclui `tokens.json` e `Papel Timbrado.pdf` em `.agents/skills/
 
 A [regra da identidade visual](.agents/skills/nip-processos/SKILL.md#identidade-visual-e-papel-timbrado) vale para novos projetos e arquivos. Mantenha os originais, o ZIP interno e as entregas da empresa fora de repositórios públicos.
 
+## Dossiês executivos
+
+Ao pedir um dossiê, o Codex usa o [guia de redação e diagramação](.agents/skills/nip-processos/references/dossie.md) e o [modelo editável](.agents/skills/nip-processos/assets/dossie.html). O modelo contém campos para preenchimento e depende dos recursos locais da identidade visual. As análises de processos continuam seguindo o modelo com três fluxogramas.
+
+> Prepare um dossiê para a diretoria sobre a revisão do cronograma. Separe entregas verificadas, pendências, impactos e decisões solicitadas. Use os registros anexos e sinalize dados ausentes.
+
 ## Primeiro exercício
 
 Copie esta solicitação no Codex.
